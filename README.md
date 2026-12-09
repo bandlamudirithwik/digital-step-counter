@@ -20,7 +20,7 @@ To design and implement a sensor-driven digital counting system that converts me
 3. **Display Stage:** Both ICs directly drive their respective common-cathode 7-segment displays (`Segments A–G`), counting up to 100 footsteps.
 
 ## 📄 Project Documentation
-* Full schematic, IC pinouts, breadboard test photos, and lab report: [Project Report](./Digital%20Step%20Counter%20project%20report.docx)
+* Full schematic, IC pinouts, breadboard test photos, and lab report: [Project Report](./Digital%20Step%20Counter%20project%20report.pdf.docx)
 
 ## done by
 * Bandlamudi Rithwik
